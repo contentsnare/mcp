@@ -1,0 +1,29 @@
+{
+  "name": "content-snare",
+  "displayName": "Content Snare",
+  "version": "2.2.2",
+  "description": "Connect Cursor to Content Snare, the client onboarding software accounting firms use to collect documents and information from clients.",
+  "author": {
+    "name": "Content Snare",
+    "email": "support@contentsnare.com"
+  },
+  "homepage": "https://contentsnare.com/client-onboarding-software/",
+  "repository": "https://github.com/contentsnare/mcp",
+  "license": "MIT",
+  "keywords": [
+    "content-snare",
+    "mcp",
+    "client-onboarding",
+    "document-collection",
+    "accounting"
+  ],
+  "logo": "mcpb/icon.png",
+  "mcpServers": {
+    "contentsnare": {
+      "command": "node",
+      "args": [
+        "${CURSOR_PLUGIN_ROOT}/dist/index.js"
+      ]
+    }
+  }
+}
