@@ -1,5 +1,7 @@
 # Content Snare MCP server
 
+[![Content Snare MCP server on Glama](https://glama.ai/mcp/servers/contentsnare/mcp/badges/score.svg)](https://glama.ai/mcp/servers/contentsnare/mcp)
+
 Lets Claude, or any other MCP client, work with your Content Snare account. Create requests from a template or build them on the fly, look up clients, review answers, and manage team members and webhooks, all by asking in plain English.
 
 It runs on your own computer and talks to the [Content Snare API](https://api.contentsnare.com/partner_api/v1/documentation) using a personal access token. It works in apps that can run MCP servers on your computer: Claude Desktop, Claude Code, Codex, Cursor, VS Code and similar. Web-only apps, such as Microsoft 365 Copilot, ChatGPT in a browser and Claude in a browser, can't use it.
