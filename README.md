@@ -4,6 +4,8 @@ Lets Claude, or any other MCP client, work with your Content Snare account. Crea
 
 It runs on your own computer and talks to the [Content Snare API](https://api.contentsnare.com/partner_api/v1/documentation) using a personal access token. It works in apps that can run MCP servers on your computer: Claude Desktop, Claude Code, Codex, Cursor, VS Code and similar. Web-only apps, such as Microsoft 365 Copilot, ChatGPT in a browser and Claude in a browser, can't use it.
 
+If you use Claude, ChatGPT, Claude Code or Codex, you can connect to the server we host instead. You log in with your Content Snare account, so you don't need to create a token. [Connect Claude, ChatGPT and other AI assistants](https://help.contentsnare.com/knowledge-base/connect-ai-assistant/) has the steps.
+
 ## Before you start
 
 - **API access on your Content Snare account.** It depends on your plan. If you're not sure, ask [support@contentsnare.com](mailto:support@contentsnare.com).

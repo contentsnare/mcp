@@ -1,0 +1,24 @@
+{
+  "name": "content-snare",
+  "version": "2.2.2",
+  "description": "Work with your Content Snare document requests from Gemini CLI. You can look up requests and clients, build requests from templates, and review the answers clients submit.",
+  "mcpServers": {
+    "contentsnare": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/dist/index.js"
+      ],
+      "env": {
+        "CONTENTSNARE_API_TOKEN": "${CONTENTSNARE_API_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Content Snare personal access token",
+      "description": "Create one in Content Snare under Settings, then Security, then Personal Access Tokens.",
+      "envVar": "CONTENTSNARE_API_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

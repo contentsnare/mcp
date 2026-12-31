@@ -20,7 +20,7 @@ npm run build:mcpb   # rebuilds dist/, then packs build/content-snare.mcpb
 
 ## Releasing
 
-1. Bump the version in `package.json`, `.claude-plugin/plugin.json` and `VERSION` in `src/index.ts`.
+1. Bump the version in `package.json`, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `gemini-extension.json` and `VERSION` in `src/index.ts`.
 2. `npm run build:mcpb`, then commit and push, including `dist/index.js`.
 3. `gh release create vX.Y.Z build/content-snare.mcpb --title vX.Y.Z --notes "..."`. Keep the asset name `content-snare.mcpb`, because the README links to `releases/latest/download/content-snare.mcpb`.
 

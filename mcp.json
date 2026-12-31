@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "contentsnare": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:contentsnare/mcp"
+      ]
+    }
+  }
+}
